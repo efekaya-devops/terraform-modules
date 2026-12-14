@@ -25,3 +25,9 @@ instead of the script. Pick whichever.
 
 `examples/aws` and `examples/gcp` show how the cloud modules wire together -
 not meant to be applied blind, put in your own bucket name / project id first.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+More platform engineering tools: [platform-engineering-toolkit](https://github.com/efekaya-devops/platform-engineering-toolkit). Help: [efekaya.io](https://efekaya.io).
